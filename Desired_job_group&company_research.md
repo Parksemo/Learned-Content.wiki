@@ -12,6 +12,10 @@
 - [LG전자 공식홈페이지](https://www.lge.co.kr)
 - [LG전자 증권정보](https://finance.naver.com/item/main.nhn?code=066570)
 - [LG전자 채용](https://www.lge.co.kr/company/recruit/talent)
+### 삼성전자
+- [삼성전자 공식홈페이지](https://www.samsung.com)
+- [삼성전자 증권정보](https://finance.naver.com/item/main.nhn?code=005930)
+- [삼성전자 채용](https://www.samsungcareers.com)
 
 ## 해당 정보와 자소서를 매칭하는 방법 계획
 ### 카카오 Data Engineering
@@ -27,3 +31,5 @@
 ### LG전자 Data Engineer
 - 지원한 분야에 대한 본인의 핵심역량과 열정에 대하여 Guide> 본인이 지원한 직무와 관련된 지식, 프로젝트경험 및 기타역량을 기술해 주십시오.
 - 입사 후 기여할 수 있는 부분에 대하여 Guide> 입사후 지원한 모집분야에서 기여할 수 있는 부분을 관련지식, 프로젝트경험 및 기타역량을 기반으로 기술해주십시오.(입사후 업무가 모호할 경우 업무를 추측해서 작성 요망)
+### 삼성전자 SW_Big Data
+- 자기소개 [대인관계,장단점,성장과정 등] (1000자 이내) [자기소개]는 자신이 회사에 필요한 사람임을 보일수 있도록 자신에 대해 좀더 자세히 적어 주십시오. 특정 특수문자의 경우 화면에는 1글자로 보이나 6~7자로 처리되는 경우가 있습니다. 이에 유의해 주시기 바랍니다.
