@@ -8,7 +8,10 @@
 - [KT 공식홈페이지](https://www.kt.com)
 - [KT 증권정보](https://finance.naver.com/item/main.nhn?code=030200)
 - [KT 채용](https://recruit.kt.com/)
-
+### LG전자
+- [LG전자 공식홈페이지](https://www.lge.co.kr)
+- [LG전자 증권정보](https://finance.naver.com/item/main.nhn?code=066570)
+- [LG전자 채용](https://www.lge.co.kr/company/recruit/talent)
 
 ## 해당 정보와 자소서를 매칭하는 방법 계획
 ### 카카오 Data Engineering
@@ -21,3 +24,6 @@
 - 본인의 직무역량과 전문성에 대해 객관적으로 판단하였을 때, 강점과 약점은 무엇이라고 생각하십니까? 그리고 그렇게 생각한 이유는 무엇인지 업무경력에 기반하여 기술하여 주십시오.
 - 직무 관련하여 성공적인 Project 수행 경험을 상세하게 설명하여 주십시오.
 - Project /개발/업무 수행 과정 중 겪었던 문제를 사례를 들어 설명하고, 그 문제를 어떤 방식으로 해결하였는지 설명해 주십시오.
+### LG전자 Data Engineer
+- 지원한 분야에 대한 본인의 핵심역량과 열정에 대하여 Guide> 본인이 지원한 직무와 관련된 지식, 프로젝트경험 및 기타역량을 기술해 주십시오.
+- 입사 후 기여할 수 있는 부분에 대하여 Guide> 입사후 지원한 모집분야에서 기여할 수 있는 부분을 관련지식, 프로젝트경험 및 기타역량을 기반으로 기술해주십시오.(입사후 업무가 모호할 경우 업무를 추측해서 작성 요망)
